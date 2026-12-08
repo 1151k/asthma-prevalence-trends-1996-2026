@@ -3,8 +3,8 @@
 
 <hr>
 
-###### Description of R scripts (all in code/ subfolder)
-- **load-data.r**: 
+###### Analysis code
+- **code/analysis-pipeline.Rmd**: 
 
 <hr>
 
